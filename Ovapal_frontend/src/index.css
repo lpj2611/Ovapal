@@ -1,0 +1,144 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ovapal Design System - Dark Mode */
+
+@layer base {
+  :root {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 217.2 32.6% 17.5%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 217.2 32.6% 17.5%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 340 82% 65%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 280 65% 25%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 340 82% 65%;
+
+    --radius: 0.75rem;
+
+    /* PCOS Custom Colors - Dark Mode */
+    --pcos-pink: 340 82% 25%;
+    --pcos-lavender: 280 65% 20%;
+    --pcos-soft-grey: 220 13% 15%;
+    --pcos-warm-dark: 222.2 84% 8%;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-gray-900 via-gray-800 to-purple-900 text-white font-poppins;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .pcos-gradient {
+    @apply bg-gradient-to-r from-pink-900 via-purple-900 to-indigo-900;
+  }
+  
+  .pcos-card {
+    @apply bg-gray-800/80 backdrop-blur-sm border border-pink-800/30 rounded-2xl shadow-lg shadow-pink-900/20 text-white;
+  }
+  
+  .pcos-button {
+    @apply bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700 text-white font-medium rounded-full px-8 py-3 transform transition-all duration-300 hover:scale-105 shadow-lg shadow-pink-800/30;
+  }
+  
+  .pcos-input {
+    @apply bg-gray-800/50 border-pink-700/30 text-white placeholder-gray-400 rounded-xl focus:border-pink-600 focus:ring-pink-600/20 transition-all duration-300;
+  }
+  
+  .mood-emoji {
+    @apply text-2xl cursor-pointer transition-all duration-300 hover:scale-125 hover:drop-shadow-lg;
+  }
+  
+  .symptom-checkbox {
+    @apply bg-gray-800/60 border-pink-700/30 text-white rounded-lg p-3 cursor-pointer transition-all duration-300 hover:bg-pink-900/20 hover:border-pink-600/50;
+  }
+  
+  .floating-chat {
+    @apply fixed bottom-6 right-6 bg-gradient-to-r from-pink-600 to-purple-600 text-white rounded-full p-4 shadow-2xl cursor-pointer transition-all duration-300 hover:scale-110 z-50;
+  }
+}
+
+/* Custom Animations */
+@keyframes gentle-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes soft-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-gentle-bounce {
+  animation: gentle-bounce 3s infinite;
+}
+
+.animate-soft-pulse {
+  animation: soft-pulse 2s infinite;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.4s ease-out;
+}
+
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }

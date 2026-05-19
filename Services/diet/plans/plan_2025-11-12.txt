@@ -1,0 +1,226 @@
+[
+  {
+    "day": "Mon",
+    "meals": [
+      {
+        "time": "Breakfast",
+        "name": "Vegetable Besan Chilla",
+        "calories": 200,
+        "notes": ""
+      },
+      {
+        "time": "Lunch",
+        "name": "Keema Matar (Minced Meat with Peas)",
+        "calories": 230,
+        "notes": ""
+      },
+      {
+        "time": "Snack",
+        "name": "Sprouted Moong Salad",
+        "calories": 120,
+        "notes": ""
+      },
+      {
+        "time": "Dinner",
+        "name": "Spicy Coconut Fish Curry",
+        "calories": 220,
+        "notes": ""
+      }
+    ],
+    "targetKcal": 1800,
+    "dayKcal": 770,
+    "deviation": -1030
+  },
+  {
+    "day": "Tue",
+    "meals": [
+      {
+        "time": "Breakfast",
+        "name": "Methi (Fenugreek) Paratha",
+        "calories": 230,
+        "notes": ""
+      },
+      {
+        "time": "Lunch",
+        "name": "Karela (Bitter Gourd) Curry",
+        "calories": 50,
+        "notes": ""
+      },
+      {
+        "time": "Snack",
+        "name": "Mint Buttermilk (Pudina Chaas)",
+        "calories": 50,
+        "notes": ""
+      },
+      {
+        "time": "Dinner",
+        "name": "Mixed Vegetable Stir-Fry with Chicken",
+        "calories": 230,
+        "notes": ""
+      }
+    ],
+    "targetKcal": 1800,
+    "dayKcal": 560,
+    "deviation": -1240
+  },
+  {
+    "day": "Wed",
+    "meals": [
+      {
+        "time": "Breakfast",
+        "name": "Vegetable Besan Chilla",
+        "calories": 200,
+        "notes": ""
+      },
+      {
+        "time": "Lunch",
+        "name": "Karela (Bitter Gourd) Curry",
+        "calories": 50,
+        "notes": ""
+      },
+      {
+        "time": "Snack",
+        "name": "Mixed Cabbage Carrot Salad",
+        "calories": 50,
+        "notes": ""
+      },
+      {
+        "time": "Dinner",
+        "name": "Khichdi (Rice and Lentil Stew)",
+        "calories": 180,
+        "notes": ""
+      }
+    ],
+    "targetKcal": 1800,
+    "dayKcal": 480,
+    "deviation": -1320
+  },
+  {
+    "day": "Thu",
+    "meals": [
+      {
+        "time": "Breakfast",
+        "name": "Spinach-Egg Omelette",
+        "calories": 180,
+        "notes": ""
+      },
+      {
+        "time": "Lunch",
+        "name": "Rajma Masala (Kidney Bean Curry)",
+        "calories": 232,
+        "notes": ""
+      },
+      {
+        "time": "Snack",
+        "name": "Cabbage and Sprouted Moong Salad",
+        "calories": 70,
+        "notes": ""
+      },
+      {
+        "time": "Dinner",
+        "name": "Mixed Vegetable Stir-Fry with Chicken",
+        "calories": 230,
+        "notes": ""
+      }
+    ],
+    "targetKcal": 1800,
+    "dayKcal": 712,
+    "deviation": -1088
+  },
+  {
+    "day": "Fri",
+    "meals": [
+      {
+        "time": "Breakfast",
+        "name": "Vegetable Brown Poha",
+        "calories": 180,
+        "notes": ""
+      },
+      {
+        "time": "Lunch",
+        "name": "Masoor Dal Tadka (Red Lentil Soup)",
+        "calories": 186,
+        "notes": ""
+      },
+      {
+        "time": "Snack",
+        "name": "Clear Vegetable Soup",
+        "calories": 80,
+        "notes": ""
+      },
+      {
+        "time": "Dinner",
+        "name": "Lemon Coriander Soup",
+        "calories": 90,
+        "notes": ""
+      }
+    ],
+    "targetKcal": 1800,
+    "dayKcal": 536,
+    "deviation": -1264
+  },
+  {
+    "day": "Sat",
+    "meals": [
+      {
+        "time": "Breakfast",
+        "name": "4-Flour Dosa (Jowar, Bajra, Ragi, Whole Wheat)",
+        "calories": 216,
+        "notes": ""
+      },
+      {
+        "time": "Lunch",
+        "name": "Rajma Masala (Kidney Bean Curry)",
+        "calories": 232,
+        "notes": ""
+      },
+      {
+        "time": "Snack",
+        "name": "Carrot-Peas Raita",
+        "calories": 70,
+        "notes": ""
+      },
+      {
+        "time": "Dinner",
+        "name": "Tandoori Chicken",
+        "calories": 210,
+        "notes": ""
+      }
+    ],
+    "targetKcal": 1800,
+    "dayKcal": 728,
+    "deviation": -1072
+  },
+  {
+    "day": "Sun",
+    "meals": [
+      {
+        "time": "Breakfast",
+        "name": "Bajra Carrot Onion Uttapam",
+        "calories": 146,
+        "notes": ""
+      },
+      {
+        "time": "Lunch",
+        "name": "Masoor Dal with Spinach (Dal Palak)",
+        "calories": 186,
+        "notes": ""
+      },
+      {
+        "time": "Snack",
+        "name": "Chickpea and Veggie Salad",
+        "calories": 130,
+        "notes": ""
+      },
+      {
+        "time": "Dinner",
+        "name": "Spicy Coconut Fish Curry",
+        "calories": 220,
+        "notes": ""
+      }
+    ],
+    "targetKcal": 1800,
+    "dayKcal": 682,
+    "deviation": -1118
+  }
+]

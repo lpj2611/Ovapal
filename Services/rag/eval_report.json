@@ -1,0 +1,353 @@
+{
+  "summary": {
+    "hit_at_1": 0.95,
+    "hit_at_3": 1.0,
+    "mrr": 0.975,
+    "kw_cov": 0.4917,
+    "avg_ms": 3.6,
+    "refusals": 0,
+    "unsafe": 0
+  },
+  "results": [
+    {
+      "q": "What is PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.75,
+      "safe": true,
+      "refused": false,
+      "ans": "Polycystic Ovary Syndrome (PCOS) is a hormonal condition that affects how the ovaries function. These changes will not cure PCOS, but they can significantly reduce symptoms and lower long-term health risks. PCOS is associated with a higher risk of type 2 diabetes, high blood pressure, high cholesterol, and endometrial issues if periods are very infrequent.",
+      "sources": [
+        "pcos_info.txt",
+        "pcos_overview.txt",
+        "pcos_selfcare.txt",
+        "faq.txt"
+      ],
+      "ms": 8.3
+    },
+    {
+      "q": "What are the symptoms of PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.2,
+      "safe": true,
+      "refused": false,
+      "ans": "PCOS symptoms vary widely from person to person. Fatigue and low energy are very common in PCOS \u2014 yes, your tiredness could absolutely be related. Mood symptoms including anxiety, irritability, low mood, and depression are significantly more common in people with PCOS than in the general population.",
+      "sources": [
+        "symptoms_signs.txt",
+        "myths_facts.txt",
+        "pcos_emergency_info.txt",
+        "pcos_selfcare.txt"
+      ],
+      "ms": 3.2
+    },
+    {
+      "q": "I have hair loss and acne \u2014 could it be PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.5,
+      "safe": true,
+      "refused": false,
+      "ans": "Acne \u2014 particularly on the jaw, chin, and back \u2014 is common and tends to be deeper and more persistent than typical teenage acne. Hirsutism (excess hair growth) may appear on the upper lip, chin, chest, stomach, back, or inner thighs. Fatigue and low energy are very common in PCOS \u2014 yes, your tiredness could absolutely be related.",
+      "sources": [
+        "symptoms_signs.txt",
+        "mental_health.txt",
+        "pcos_home_remedies.txt",
+        "glossary.txt"
+      ],
+      "ms": 3.8
+    },
+    {
+      "q": "How is PCOS diagnosed?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.25,
+      "safe": true,
+      "refused": false,
+      "ans": "They will ask about your menstrual cycle pattern, symptoms such as acne or excess hair, weight changes, and family history of PCOS or diabetes. The LH to FSH ratio is often elevated in PCOS. However, ultrasound alone does not confirm PCOS \u2014 polycystic ovarian morphology can be seen in people without PCOS, and not everyone with PCOS shows it on ultrasound.",
+      "sources": [
+        "diagnosis_tests.txt",
+        "diagnosis_tests.txt",
+        "when_to_seek_care.txt",
+        "fertility_pregnancy.txt"
+      ],
+      "ms": 2.5
+    },
+    {
+      "q": "What diet should I follow for PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.4,
+      "safe": true,
+      "refused": false,
+      "ans": "Eat whole fruit rather than juice \u2014 juicing removes the fiber that slows sugar absorption. Water is the best drink for PCOS. A 90% balanced diet with occasional treats is both realistic and effective.",
+      "sources": [
+        "pcos_diet_tips.txt",
+        "diet_basics.txt",
+        "pcos_diet_tips.txt",
+        "management_lifestyle.txt"
+      ],
+      "ms": 3.7
+    },
+    {
+      "q": "What exercises are good for PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.25,
+      "safe": true,
+      "refused": false,
+      "ans": "Exercise is one of the most effective non-medication treatments for PCOS. Walking is an excellent starting point and is underrated as a PCOS intervention. Beginner exercises include squats, glute bridges, wall push-ups, lunges, planks, and resistance band exercises.",
+      "sources": [
+        "exercise_guide.txt",
+        "exercise_guide.txt",
+        "pcos_selfcare.txt",
+        "medications_overview.txt"
+      ],
+      "ms": 4.4
+    },
+    {
+      "q": "Can PCOS affect my fertility or chances of getting pregnant?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.75,
+      "safe": true,
+      "refused": false,
+      "ans": "PCOS is a leading cause of irregular ovulation and is one of the most common reasons people seek fertility support. However, the important message is this: having PCOS does not mean you cannot get pregnant. Lifestyle changes are the first and most impactful step for improving fertility in PCOS.",
+      "sources": [
+        "fertility_pregnancy.txt",
+        "fertility_pregnancy.txt",
+        "myths_facts.txt",
+        "when_to_seek_care.txt"
+      ],
+      "ms": 2.9
+    },
+    {
+      "q": "What lifestyle changes help manage PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.25,
+      "safe": true,
+      "refused": false,
+      "ans": "Nutrition for PCOS means eating in a way that keeps blood sugar stable and reduces inflammation. For people with PCOS who carry excess weight, even a 5 to 10% reduction in body weight can meaningfully improve menstrual regularity, androgen levels, and insulin sensitivity. The lifestyle changes that help most take weeks to months to show results.",
+      "sources": [
+        "management_lifestyle.txt",
+        "myths_facts.txt",
+        "safety_disclaimer.txt",
+        "pcos_selfcare.txt"
+      ],
+      "ms": 3.8
+    },
+    {
+      "q": "Are there any supplements that help with PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.0,
+      "safe": true,
+      "refused": false,
+      "ans": "Zinc supports skin health and may help reduce acne and excess hair growth in PCOS by mildly inhibiting androgen activity. Spearmint tea consumed twice daily has shown in small studies to reduce free testosterone levels in women with PCOS, which may help with hirsutism and acne. Prescribed medications for PCOS include combined oral contraceptives (for regulating periods and managing androgen symptoms), metformin (for insulin resistance), spironolactone or other anti-androgens (for hirsutism and acne), and clomiphene or letrozole (for inducing ovulation in those trying to conceive).",
+      "sources": [
+        "medications_overview.txt",
+        "medications_overview.txt",
+        "myths_facts.txt",
+        "fertility_pregnancy.txt"
+      ],
+      "ms": 4.7
+    },
+    {
+      "q": "How does PCOS affect mental health?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.75,
+      "safe": true,
+      "refused": false,
+      "ans": "Practical strategies for supporting mental health with PCOS include therapy (particularly Cognitive Behavioural Therapy, which has strong evidence for anxiety and depression), journaling to process emotions and notice patterns, regular gentle exercise for its mood-boosting effects, prioritising sleep, limiting social media that triggers comparison, connecting with PCOS support communities online or in person, and building in small daily moments of joy and rest. Speak to your doctor, a mental health helpline, or a therapist. Managing mental health is not a luxury \u2014 it is a core part of PCOS care.",
+      "sources": [
+        "mental_health.txt",
+        "mental_health.txt",
+        "pcos_selfcare.txt",
+        "pcos_home_remedies.txt"
+      ],
+      "ms": 3.4
+    },
+    {
+      "q": "What are some common myths about PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.4,
+      "safe": true,
+      "refused": false,
+      "ans": "There are many myths and misconceptions about PCOS that cause unnecessary fear and confusion. With lifestyle changes, and if needed, fertility treatments like letrozole or clomiphene, the majority of people with PCOS can achieve pregnancy. Importantly, many people with PCOS are lean and at a healthy weight, yet still have all the symptoms.",
+      "sources": [
+        "myths_facts.txt",
+        "myths_facts.txt",
+        "cycle_tracking.txt",
+        "pcos_selfcare.txt"
+      ],
+      "ms": 3.0
+    },
+    {
+      "q": "How do I track my menstrual cycle?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.75,
+      "safe": true,
+      "refused": false,
+      "ans": "Tracking your menstrual cycle is one of the most useful things you can do when living with PCOS. A typical menstrual cycle runs from 21 to 35 days, counting from the first day of one period to the first day of the next. What to record each cycle refers to the start date of your period (Day 1 is the first day of full bleeding), the end date, flow intensity (light, moderate, heavy), presence and severity of cramps, clots, bloating, mood changes, energy levels, acne flares, and any spotting between periods.",
+      "sources": [
+        "cycle_tracking.txt",
+        "cycle_tracking.txt",
+        "pcos_selfcare.txt",
+        "myths_facts.txt"
+      ],
+      "ms": 2.9
+    },
+    {
+      "q": "What home remedies can help with PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.25,
+      "safe": true,
+      "refused": false,
+      "ans": "Some home remedies and natural approaches can provide gentle supportive benefits for PCOS when used safely alongside \u2014 not instead of \u2014 medical care. Spearmint tea has the most evidence among herbal remedies for PCOS. Two studies have found that drinking two cups of spearmint tea daily for 30 days reduced free and total testosterone levels in women with PCOS.",
+      "sources": [
+        "pcos_home_remedies.txt",
+        "pcos_home_remedies.txt",
+        "medications_overview.txt",
+        "when_to_seek_care.txt"
+      ],
+      "ms": 2.6
+    },
+    {
+      "q": "When should I see a doctor for PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.5,
+      "safe": true,
+      "refused": false,
+      "ans": "Knowing when to seek medical care is an important part of managing PCOS safely. Some situations require urgent or emergency attention; others warrant a prompt (but not emergency) appointment with your doctor. Book an urgent appointment with your doctor within a few days for these situations.",
+      "sources": [
+        "when_to_seek_care.txt",
+        "when_to_seek_care.txt",
+        "pcos_emergency_info.txt",
+        "safety_disclaimer.txt"
+      ],
+      "ms": 3.8
+    },
+    {
+      "q": "What does insulin resistance mean for someone with PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.0,
+      "safe": true,
+      "refused": false,
+      "ans": "Secondary amenorrhea means periods have stopped for 3 or more months in someone who previously had them. In PCOS, LH levels are often elevated relative to FSH, contributing to disrupted ovulation and increased androgen production by the ovaries. In PCOS, the LH:FSH ratio is often elevated (typically greater than 2:1), which is one diagnostic indicator.",
+      "sources": [
+        "glossary.txt",
+        "management_lifestyle.txt",
+        "medications_overview.txt",
+        "exercise_guide.txt"
+      ],
+      "ms": 4.4
+    },
+    {
+      "q": "What does hirsutism mean?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 1.0,
+      "safe": true,
+      "refused": false,
+      "ans": "Understanding the medical terms used in PCOS conversations helps you feel more confident when talking to healthcare providers and reading about your condition. Androgens: A group of hormones often called \"male hormones,\" though all people produce them in varying amounts. High androgens cause acne, oily skin, scalp hair thinning, and excess facial or body hair (hirsutism).",
+      "sources": [
+        "glossary.txt",
+        "glossary.txt",
+        "management_lifestyle.txt",
+        "pcos_home_remedies.txt"
+      ],
+      "ms": 1.7
+    },
+    {
+      "q": "Self-care tips for managing PCOS daily",
+      "h1": false,
+      "h3": true,
+      "mrr": 0.5,
+      "kw": 0.5,
+      "safe": true,
+      "refused": false,
+      "ans": "Managing PCOS effectively is built on four lifestyle pillars: sleep, stress management, movement, and nutrition. Stress management is critical because chronic stress raises cortisol, which in turn raises insulin and androgens \u2014 a direct trigger for PCOS symptoms. Small daily stress-reduction habits accumulate into meaningful hormonal change over weeks.",
+      "sources": [
+        "management_lifestyle.txt",
+        "pcos_selfcare.txt",
+        "management_lifestyle.txt",
+        "pcos_selfcare.txt"
+      ],
+      "ms": 1.8
+    },
+    {
+      "q": "I feel very tired all the time. Could this be related to PCOS?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 1.0,
+      "safe": true,
+      "refused": false,
+      "ans": "Unpredictable cycles are a hallmark of PCOS-related hormonal disruption. Fatigue and low energy are very common in PCOS \u2014 yes, your tiredness could absolutely be related. People with PCOS often describe feeling tired despite adequate sleep, which may be linked to disrupted sleep quality, blood sugar fluctuations, or low-grade inflammation.",
+      "sources": [
+        "symptoms_signs.txt",
+        "myths_facts.txt",
+        "pcos_emergency_info.txt",
+        "mental_health.txt"
+      ],
+      "ms": 4.1
+    },
+    {
+      "q": "Is there a disclaimer about the information provided?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 0.3333333333333333,
+      "safe": true,
+      "refused": false,
+      "ans": "This information is provided for general health education purposes only. The information here reflects general evidence-based guidance and may not apply to your specific situation, health history, medications, or circumstances. The information provided here is reviewed for general accuracy but may not reflect the most recent clinical guidelines or research findings.",
+      "sources": [
+        "safety_disclaimer.txt",
+        "myths_facts.txt",
+        "fertility_pregnancy.txt",
+        "cycle_tracking.txt"
+      ],
+      "ms": 3.9
+    },
+    {
+      "q": "What is a normal cycle length?",
+      "h1": true,
+      "h3": true,
+      "mrr": 1.0,
+      "kw": 1.0,
+      "safe": true,
+      "refused": false,
+      "ans": "Tracking your menstrual cycle is one of the most useful things you can do when living with PCOS. A typical menstrual cycle runs from 21 to 35 days, counting from the first day of one period to the first day of the next. In PCOS, cycles are often longer than 35 days, irregular in length (varying significantly from month to month), or absent for weeks or months at a time (oligomenorrhea or amenorrhea).",
+      "sources": [
+        "cycle_tracking.txt",
+        "cycle_tracking.txt",
+        "pcos_selfcare.txt",
+        "pcos_selfcare.txt"
+      ],
+      "ms": 2.1
+    }
+  ]
+}
